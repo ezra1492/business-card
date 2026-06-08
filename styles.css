@@ -1,0 +1,103 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.avatar {
+    width: 175px;
+    border-radius: 75px;
+}
+
+.card {
+    width: 550px;
+    margin: 0 auto;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    background: #caf0f8;
+    color: #2b2839;
+    border-bottom: 8px solid #023e8a;
+    border-top: 8px solid #023e8a;
+}
+
+    /* Text */
+.bold {
+    font-weight: 600;
+}    
+    
+.text-align-left {
+    text-align: left;
+}
+
+.right {
+    text-align: right;
+}
+
+.height {
+    line-height: 20%;
+}
+
+.apostrophe {
+    font-size: 75%;
+}
+
+h3 {
+    font-size: x-large;
+    box-shadow:
+      1px 1px 1px #8da9c4,
+      -0.2em 0.2em 0.2em #8da9c4;
+}
+
+h4 {
+    text-align: right;
+}
+
+a {
+    color: #2b2839;
+    text-decoration: none;
+}
+
+a:hover {
+    color: black;
+    background: yellow;
+}
+
+@media (hover: hover) {
+    a:hover {
+        color: white;
+        background: #2b2839;
+    }
+}
+
+.emoji {
+    width: 60px;
+    animation: floatEmoji 3s ease-in-out infinite alternate;
+}
+
+@keyframes floatEmoji {
+    0% {
+        transform: translateY(3 0px);
+    }
+    100% {
+        transform: translateY(-30px);
+    }
+}
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
